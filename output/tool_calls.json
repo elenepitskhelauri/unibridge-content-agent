@@ -1,0 +1,30 @@
+[
+  {
+    "stage": "planner",
+    "tool": "offline_demo",
+    "started_at_utc": "2026-12-01T14:40:01.822133+00:00",
+    "status": "ok",
+    "duration_seconds": 0.0
+  },
+  {
+    "stage": "researcher",
+    "tool": "offline_demo",
+    "started_at_utc": "2026-12-01T14:40:01.822133+00:00",
+    "status": "ok",
+    "duration_seconds": 0.0
+  },
+  {
+    "stage": "writer",
+    "tool": "offline_demo",
+    "started_at_utc": "2026-12-01T14:40:01.822133+00:00",
+    "status": "ok",
+    "duration_seconds": 0.0
+  },
+  {
+    "stage": "reviewer",
+    "tool": "offline_demo",
+    "started_at_utc": "2026-12-01T14:40:01.822133+00:00",
+    "status": "ok",
+    "duration_seconds": 0.0
+  }
+]

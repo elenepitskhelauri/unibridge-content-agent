@@ -1,0 +1,1 @@
+Evidence inventory: [B1] Brand profile states UniBridge is a startup. Product, audience, partnerships and launch status are unverified. No external source supplied. Suggested research: confirm official website and approved product description.

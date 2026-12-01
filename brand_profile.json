@@ -1,0 +1,10 @@
+{
+  "brand": "UniBridge",
+  "description": "UniBridge is a startup. Its specific product, audience, and claims have not yet been verified.",
+  "audience": "Not yet verified",
+  "tone": "Clear, warm, credible, specific where supported",
+  "website": "",
+  "approved_facts": [],
+  "prohibited_claims": ["Unverified user counts", "Unverified partnerships", "Unverified product features", "Unverified launch dates", "Unverified pricing"],
+  "content_goal": "Introduce the brand thoughtfully without inventing its offering"
+}
